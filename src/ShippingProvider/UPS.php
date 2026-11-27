@@ -483,7 +483,7 @@ class UPS extends Auto {
 		$query_args = $this->parse_pickup_location_query_args( $query_args );
 		$address    = $this->parse_pickup_location_address_args( $address );
 		$excluded   = PickupDelivery::get_excluded_gateways();
-		$max_weight = wc_get_weight( 20, wc_stc_get_packaging_dimension_unit(), 'kg' );
+		$max_weight = wc_get_weight( 20, wc_stc_get_packaging_weight_unit(), 'kg' );
 
 		$supports = ! in_array( $query_args['payment_gateway'], $excluded, true ) && $query_args['max_weight'] <= $max_weight;
 
