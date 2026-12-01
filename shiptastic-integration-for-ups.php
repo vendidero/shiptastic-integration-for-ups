@@ -1,6 +1,6 @@
 <?php
 /**
- * Plugin Name: Shiptastic integration for UPS
+ * Plugin Name: Shiptastic integration for UPS – WooCommerce Shipping Labels & Returns
  * Plugin URI: https://vendidero.com/doc/shiptastic/integrate-with-ups
  * Description: Seamlessly integrate UPS with Shiptastic and create labels from within your admin dashboard.
  * Author: vendidero
